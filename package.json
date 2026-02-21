@@ -7,7 +7,7 @@
     "dev": "nodemon server.js"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.490.0",
+    "@aws-sdk/client-s3": "^3.995.0",
     "adm-zip": "^0.5.9",
     "bcryptjs": "^2.4.3",
     "compression": "^1.7.4",
